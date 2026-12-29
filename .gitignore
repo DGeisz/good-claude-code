@@ -1,0 +1,31 @@
+# Generated files and copies of upstream assets
+backups/
+*backups/
+preview.html
+metadata.json
+*.vsix
+extensions/
+webview/
+index.css
+
+# Machine-specific deployment and configuration
+deploy*.py
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+.vscode/
+.cursor/
+.idea/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
